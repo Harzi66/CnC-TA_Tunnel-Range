@@ -5,7 +5,7 @@
     <img src="https://img.shields.io/badge/version-0.2.52-blue" alt="Version 0.2.52">
     <img src="https://img.shields.io/badge/languages-DE%20%7C%20EN%20%7C%20ES%20%7C%20FR-2ea44f" alt="Languages: German, English, Spanish and French">
     <img src="https://img.shields.io/badge/userscript-Tampermonkey-orange" alt="Userscript">
-    <img src="https://img.shields.io/badge/license-not%20specified-lightgrey" alt="No license specified">
+    <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License: GPL-3.0-or-later">
   </p>
 </div>
 
